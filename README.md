@@ -1,4 +1,6 @@
 
+[![Post welcome comment](https://github.com/devopswithprashant/hello-github-action/actions/workflows/welcome.yml/badge.svg)](https://github.com/devopswithprashant/hello-github-action/actions/workflows/welcome.yml)
+
 <div align="center">
 
 # 🎉 Congratulations devopswithprashant! 🎉
